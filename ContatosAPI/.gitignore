@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build
+bin/
+obj/
+
+# Rider
+.idea/
+
+# Pacotes
+*.nupkg
+*.snupkg
+
+# Configurações locais
+appsettings.Local.json
+
+# EF Migrations
+Migrations/*.Designer.cs
+
+# Bancos locais
+*.db
+*.db-journal
